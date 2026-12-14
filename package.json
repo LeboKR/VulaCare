@@ -1,0 +1,25 @@
+{
+  "name": "vulacare",
+  "version": "1.0.0",
+  "description": "ServiceFlow SA is a full-stack institutional service management platform for South African universities and public clinics, streamlining enquiries, support tickets, appointment booking, queue tracking, and notifications through AI-powered automation and centralised administration.",
+  "homepage": "https://github.com/LeboKR/VulaCare#readme",
+  "bugs": {
+    "url": "https://github.com/LeboKR/VulaCare/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeboKR/VulaCare.git"
+  },
+  "license": "MIT",
+  "author": "Lebza",
+  "type": "module",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch" : "tailwindcss -i ./input.css -o ./output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
